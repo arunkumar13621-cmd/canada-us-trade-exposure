@@ -1,0 +1,365 @@
+{
+ "table": "36-10-0222-01",
+ "product_id": 36100222,
+ "title": "Gross domestic product, expenditure-based, provincial and territorial, annual",
+ "release_time": "2026-11-05T08:30",
+ "retrieved": "2026-12-12",
+ "method": "Statistics Canada Web Data Service, getDataFromCubePidCoordAndLatestNPeriods",
+ "requests": [
+  {
+   "latest_n": 3,
+   "coordinates": [
+    "2.2.38.0.0.0.0.0.0.0",
+    "3.2.38.0.0.0.0.0.0.0",
+    "4.2.38.0.0.0.0.0.0.0",
+    "5.2.38.0.0.0.0.0.0.0",
+    "6.2.38.0.0.0.0.0.0.0",
+    "7.2.38.0.0.0.0.0.0.0",
+    "8.2.38.0.0.0.0.0.0.0",
+    "9.2.38.0.0.0.0.0.0.0",
+    "10.2.38.0.0.0.0.0.0.0",
+    "11.2.38.0.0.0.0.0.0.0"
+   ]
+  }
+ ],
+ "doi": "https://doi.org/10.25318/3610022201-eng",
+ "units": {
+  "value": "Dollars, millions"
+ },
+ "dimensions": [
+  {
+   "position": 1,
+   "name": "Geography",
+   "members": {
+    "2": "Newfoundland and Labrador",
+    "3": "Prince Edward Island",
+    "4": "Nova Scotia",
+    "5": "New Brunswick",
+    "6": "Quebec",
+    "7": "Ontario",
+    "8": "Manitoba",
+    "9": "Saskatchewan",
+    "10": "Alberta",
+    "11": "British Columbia"
+   }
+  },
+  {
+   "position": 2,
+   "name": "Prices",
+   "members": {
+    "2": "Current prices"
+   }
+  },
+  {
+   "position": 3,
+   "name": "Estimates",
+   "members": {
+    "38": "Gross domestic product at market prices"
+   }
+  }
+ ],
+ "series": [
+  {
+   "coordinate": "10.2.38.0.0.0.0.0.0.0",
+   "vector_id": 62788353,
+   "points": [
+    {
+     "ref_period": "2023-01-01",
+     "value": 453093,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    },
+    {
+     "ref_period": "2024-01-01",
+     "value": 474050,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    },
+    {
+     "ref_period": "2025-01-01",
+     "value": 482370,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "coordinate": "11.2.38.0.0.0.0.0.0.0",
+   "vector_id": 62788470,
+   "points": [
+    {
+     "ref_period": "2023-01-01",
+     "value": 413645,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    },
+    {
+     "ref_period": "2024-01-01",
+     "value": 429805,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    },
+    {
+     "ref_period": "2025-01-01",
+     "value": 448072,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "coordinate": "2.2.38.0.0.0.0.0.0.0",
+   "vector_id": 62787417,
+   "points": [
+    {
+     "ref_period": "2023-01-01",
+     "value": 39750,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    },
+    {
+     "ref_period": "2024-01-01",
+     "value": 41735,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    },
+    {
+     "ref_period": "2025-01-01",
+     "value": 43749,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "coordinate": "3.2.38.0.0.0.0.0.0.0",
+   "vector_id": 62787534,
+   "points": [
+    {
+     "ref_period": "2023-01-01",
+     "value": 10032,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    },
+    {
+     "ref_period": "2024-01-01",
+     "value": 10894,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    },
+    {
+     "ref_period": "2025-01-01",
+     "value": 11469,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "coordinate": "4.2.38.0.0.0.0.0.0.0",
+   "vector_id": 62787651,
+   "points": [
+    {
+     "ref_period": "2023-01-01",
+     "value": 60147,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    },
+    {
+     "ref_period": "2024-01-01",
+     "value": 65569,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    },
+    {
+     "ref_period": "2025-01-01",
+     "value": 69929,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "coordinate": "5.2.38.0.0.0.0.0.0.0",
+   "vector_id": 62787768,
+   "points": [
+    {
+     "ref_period": "2023-01-01",
+     "value": 46468,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    },
+    {
+     "ref_period": "2024-01-01",
+     "value": 49066,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    },
+    {
+     "ref_period": "2025-01-01",
+     "value": 52357,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "coordinate": "6.2.38.0.0.0.0.0.0.0",
+   "vector_id": 62787885,
+   "points": [
+    {
+     "ref_period": "2023-01-01",
+     "value": 580915,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    },
+    {
+     "ref_period": "2024-01-01",
+     "value": 615002,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    },
+    {
+     "ref_period": "2025-01-01",
+     "value": 646481,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "coordinate": "7.2.38.0.0.0.0.0.0.0",
+   "vector_id": 62788002,
+   "points": [
+    {
+     "ref_period": "2023-01-01",
+     "value": 1138524,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    },
+    {
+     "ref_period": "2024-01-01",
+     "value": 1200199,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    },
+    {
+     "ref_period": "2025-01-01",
+     "value": 1258597,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "coordinate": "8.2.38.0.0.0.0.0.0.0",
+   "vector_id": 62788119,
+   "points": [
+    {
+     "ref_period": "2023-01-01",
+     "value": 92452,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    },
+    {
+     "ref_period": "2024-01-01",
+     "value": 96501,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    },
+    {
+     "ref_period": "2025-01-01",
+     "value": 100781,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "coordinate": "9.2.38.0.0.0.0.0.0.0",
+   "vector_id": 62788236,
+   "points": [
+    {
+     "ref_period": "2023-01-01",
+     "value": 110529,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    },
+    {
+     "ref_period": "2024-01-01",
+     "value": 110183,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    },
+    {
+     "ref_period": "2025-01-01",
+     "value": 115561,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 6,
+     "decimals": 0
+    }
+   ]
+  }
+ ],
+ "requested_without_data": [],
+ "notes": []
+}

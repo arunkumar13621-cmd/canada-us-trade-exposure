@@ -1,0 +1,121 @@
+province,naics,gdp_millions
+Newfoundland and Labrador,All industries,36799.5
+Newfoundland and Labrador,Crop and animal production,189.3
+Newfoundland and Labrador,Forestry and logging,41.4
+Newfoundland and Labrador,"Fishing, hunting and trapping",368.0
+Newfoundland and Labrador,Oil and gas extraction,6872.8
+Newfoundland and Labrador,Mining and quarrying (except oil and gas),2477.8
+Newfoundland and Labrador,Coal mining,0.0
+Newfoundland and Labrador,"Electric power generation, transmission and distribution",872.4
+Newfoundland and Labrador,Food manufacturing,377.8
+Newfoundland and Labrador,Wood product manufacturing,39.7
+Newfoundland and Labrador,Paper manufacturing,91.7
+Newfoundland and Labrador,Petroleum and coal product manufacturing,0.0
+Prince Edward Island,All industries,9145.0
+Prince Edward Island,Crop and animal production,313.1
+Prince Edward Island,Forestry and logging,6.5
+Prince Edward Island,"Fishing, hunting and trapping",202.4
+Prince Edward Island,Oil and gas extraction,0.0
+Prince Edward Island,Mining and quarrying (except oil and gas),3.8
+Prince Edward Island,Coal mining,0.0
+Prince Edward Island,"Electric power generation, transmission and distribution",111.6
+Prince Edward Island,Food manufacturing,437.3
+Prince Edward Island,Wood product manufacturing,10.6
+Prince Edward Island,Paper manufacturing,36.3
+Prince Edward Island,Petroleum and coal product manufacturing,3.0
+Nova Scotia,All industries,54653.6
+Nova Scotia,Crop and animal production,343.3
+Nova Scotia,Forestry and logging,96.1
+Nova Scotia,"Fishing, hunting and trapping",729.2
+Nova Scotia,Oil and gas extraction,0.0
+Nova Scotia,Mining and quarrying (except oil and gas),237.3
+Nova Scotia,Coal mining,11.7
+Nova Scotia,"Electric power generation, transmission and distribution",685.4
+Nova Scotia,Food manufacturing,793.8
+Nova Scotia,Wood product manufacturing,153.0
+Nova Scotia,Paper manufacturing,110.4
+Nova Scotia,Petroleum and coal product manufacturing,20.0
+New Brunswick,All industries,41879.4
+New Brunswick,Crop and animal production,595.5
+New Brunswick,Forestry and logging,307.0
+New Brunswick,"Fishing, hunting and trapping",297.4
+New Brunswick,Oil and gas extraction,2.7
+New Brunswick,Mining and quarrying (except oil and gas),183.1
+New Brunswick,Coal mining,0.0
+New Brunswick,"Electric power generation, transmission and distribution",1120.4
+New Brunswick,Food manufacturing,925.9
+New Brunswick,Wood product manufacturing,622.4
+New Brunswick,Paper manufacturing,609.4
+New Brunswick,Petroleum and coal product manufacturing,808.1
+Quebec,All industries,537558.8
+Quebec,Crop and animal production,4742.0
+Quebec,Forestry and logging,833.1
+Quebec,"Fishing, hunting and trapping",227.9
+Quebec,Oil and gas extraction,4.3
+Quebec,Mining and quarrying (except oil and gas),8233.4
+Quebec,Coal mining,0.0
+Quebec,"Electric power generation, transmission and distribution",13747.1
+Quebec,Food manufacturing,8403.3
+Quebec,Wood product manufacturing,3918.6
+Quebec,Paper manufacturing,4032.6
+Quebec,Petroleum and coal product manufacturing,2875.7
+Ontario,All industries,1058804.8
+Ontario,Crop and animal production,9284.0
+Ontario,Forestry and logging,595.0
+Ontario,"Fishing, hunting and trapping",36.0
+Ontario,Oil and gas extraction,613.4
+Ontario,Mining and quarrying (except oil and gas),9189.8
+Ontario,Coal mining,0.0
+Ontario,"Electric power generation, transmission and distribution",16244.2
+Ontario,Food manufacturing,16708.9
+Ontario,Wood product manufacturing,2790.9
+Ontario,Paper manufacturing,3532.7
+Ontario,Petroleum and coal product manufacturing,5943.8
+Manitoba,All industries,85782.9
+Manitoba,Crop and animal production,4068.4
+Manitoba,Forestry and logging,36.5
+Manitoba,"Fishing, hunting and trapping",20.3
+Manitoba,Oil and gas extraction,1195.8
+Manitoba,Mining and quarrying (except oil and gas),702.7
+Manitoba,Coal mining,0.0
+Manitoba,"Electric power generation, transmission and distribution",2687.9
+Manitoba,Food manufacturing,2171.9
+Manitoba,Wood product manufacturing,307.9
+Manitoba,Paper manufacturing,204.6
+Manitoba,Petroleum and coal product manufacturing,18.4
+Saskatchewan,All industries,103741.4
+Saskatchewan,Crop and animal production,8921.3
+Saskatchewan,Forestry and logging,58.7
+Saskatchewan,"Fishing, hunting and trapping",3.1
+Saskatchewan,Oil and gas extraction,11388.7
+Saskatchewan,Mining and quarrying (except oil and gas),11724.3
+Saskatchewan,Coal mining,224.2
+Saskatchewan,"Electric power generation, transmission and distribution",2070.1
+Saskatchewan,Food manufacturing,1539.1
+Saskatchewan,Wood product manufacturing,346.1
+Saskatchewan,Paper manufacturing,87.7
+Saskatchewan,Petroleum and coal product manufacturing,2222.4
+Alberta,All industries,438874.6
+Alberta,Crop and animal production,6945.0
+Alberta,Forestry and logging,535.4
+Alberta,"Fishing, hunting and trapping",4.0
+British Columbia,All industries,385901.1
+British Columbia,Crop and animal production,2527.7
+British Columbia,Forestry and logging,2171.0
+British Columbia,"Fishing, hunting and trapping",245.5
+British Columbia,Oil and gas extraction,7945.3
+British Columbia,Mining and quarrying (except oil and gas),8807.3
+British Columbia,Coal mining,6478.8
+British Columbia,"Electric power generation, transmission and distribution",4970.2
+British Columbia,Food manufacturing,2663.8
+British Columbia,Wood product manufacturing,2734.4
+British Columbia,Paper manufacturing,1040.4
+British Columbia,Petroleum and coal product manufacturing,1576.9
+Alberta,Oil and gas extraction,98186.6
+Alberta,Mining and quarrying (except oil and gas),1544.0
+Alberta,Coal mining,1031.1
+Alberta,"Electric power generation, transmission and distribution",4665.9
+Alberta,Food manufacturing,4684.5
+Alberta,Wood product manufacturing,1643.1
+Alberta,Paper manufacturing,586.0
+Alberta,Petroleum and coal product manufacturing,8861.5

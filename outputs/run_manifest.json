@@ -1,0 +1,38 @@
+{
+  "written_at_utc": "2026-12-13T18:24:06Z",
+  "inputs": {
+    "12100175_trade_provinces.json": "ffca32ef028d1831e99c45fe0044c5a93260cd867d49e581bbca69d627b5eace",
+    "14100327_employment_provinces.json": "8d400107849cf8b521c85e6bcc055490deb27ed6454673aab299522250a17d0e",
+    "36100113_io_multipliers_provinces.json": "246de146fc930989fd507e4e7fb638c73b5d3183d55c9cffb33637e9e9721b9e",
+    "36100222_gdp_provinces.json": "47948dd3b6b61747329c1ba55c5899d57daeed990a2db684cdb67d39db6fd95c",
+    "36100711_gdp_industry_provinces.json": "6d1cbe525c1b194fc48f6b2a229c8c73728841f8bc81cf6e084c5f22400f4fe5",
+    "ne_50m_canada_provinces.geojson": "2a80883c3d79f7fbc1ec4de065126d11cbcb67e3f1661623a19537a7cd351bc9"
+  },
+  "config": {
+    "scenarios.yaml": "dff77520afcfe87f6ff0173447b883254cf47142c558517d89987e9686d9f5ef"
+  },
+  "checks_passed": 6,
+  "checks_total": 6,
+  "outputs": {
+    "Briefing_Note.pdf": "39352a5ac4f72bdefb810a9b1135b7f3911d10d7718990a47c45b81626c2b3b1",
+    "Canada_US_Trade_Exposure_Workbook.xlsx": "6eddb855fd86e19b3e228b84357cf1dbc91cb99ec40451600fda7e21bf7f1545",
+    "charts/event_study.png": "1c50dfc0f65c1979576fc4b69710ee938e97c0e88c5dbd52c2ac678e94de41f4",
+    "charts/exposure_map.png": "9c10af56f51667c1022840350d0393e83a2818e19c3682d0e00f22907f6e05d8",
+    "charts/product_effects.png": "36e5c96c3e197a4e7bdfc2b57a35639ae001600e75a36e9abc5584a55e950cb3",
+    "charts/scenario_by_province.png": "433670ded986ed11cb46365cf48d691d1e1a06555654a01a546ecfefc3b674b8",
+    "charts/us_vs_other_index.png": "70dce4dea6185d8046a189a6a33c8d7ffbb47d061558ceac445d9ec90fdc4c2d",
+    "checks.json": "ef006c56b03c9f8f09304b4cfb68706d1a71b9995ebc1424fd259a659dc61bb5",
+    "summary.json": "2db676918d610262373a21794750aae9869f287909179a5f0b7551388569633d",
+    "tables/did_by_product.csv": "72871467df1e8dc52a11018291dc76f0bcaff0cde714ddb8abef08b09100a917",
+    "tables/did_by_province.csv": "214f9bd3367eb06d755b303e10ff929ad44a7268ba7255501cabddf4f675aa19",
+    "tables/did_event_study.csv": "260a6fcd68b014c65e1878d98704f298632c6224b428642acf1cb48e00570e26",
+    "tables/did_main_and_robustness.csv": "2748ce4e10dbee498a630cf375573c43b6b64fd18abac81927885b1464822089",
+    "tables/exports_by_province_product_2025.csv": "c091c4acf5efa35d59ed84033250438554c48ea5decd194f530e23ea9ad857bd",
+    "tables/exports_jan_oct_change.csv": "bd232afbf91a46d37455e56db58f913765cddf4975130d481b75f54e016c374f",
+    "tables/io_effective_multipliers.csv": "c82f22fd925da6535bd1f1c746421c3e03bb2a661a894b9ad5df94594c5b9c93",
+    "tables/io_industry_weights.csv": "60f7c5345df82d7211f60eff50b49e9ff9571157b52f6fe3d113a7501d0736f1",
+    "tables/province_exposure_2025.csv": "74d90ec638d3178c9d773d923f80fad19a661b673905a594aea6bbd502243094",
+    "tables/scenario_uniform_10_by_product.csv": "be54af670e5b3c6d486b13db95d20d2a1a410ca5e83f43e4875b440753104d9b",
+    "tables/scenario_uniform_10_by_province.csv": "7a79bbab4199af7bebf906422d22f6cfaf2f675f19ed9f07cbc7e51d39c4b903"
+  }
+}

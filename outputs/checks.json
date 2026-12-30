@@ -1,0 +1,36 @@
+{
+  "trade": [
+    {
+      "check": "product sections add up to the all-merchandise total (all countries and US)",
+      "passed": true,
+      "detail": "largest monthly gap $4 thousand over 700 province-months"
+    },
+    {
+      "check": "US exports never exceed exports to all countries",
+      "passed": true,
+      "detail": "0 series-months where they do"
+    },
+    {
+      "check": "every series has all 70 months",
+      "passed": true,
+      "detail": "140 series, 70 to 70 months"
+    }
+  ],
+  "input_output": [
+    {
+      "check": "published multipliers add up (direct + indirect = simple, simple + induced = total, within <= all provinces)",
+      "passed": true,
+      "detail": "700 province-industry-variable-coverage groups"
+    },
+    {
+      "check": "industry weights for each province and product add to 1",
+      "passed": true,
+      "detail": "110 rows, sums 1.000000 to 1.000000"
+    },
+    {
+      "check": "effective multipliers: direct + indirect + induced = total, within rounding",
+      "passed": true,
+      "detail": "880 combinations, largest gap 0.0010"
+    }
+  ]
+}

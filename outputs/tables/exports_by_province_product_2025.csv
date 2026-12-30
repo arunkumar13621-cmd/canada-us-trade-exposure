@@ -1,0 +1,111 @@
+province,flow,product,all_countries,us,non_us,us_share_pct
+Alberta,Domestic export,Aircraft and other transportation equipment and parts,722395.0,374892.0,347503.0,51.895708026772056
+Alberta,Domestic export,"Basic and industrial chemical, plastic and rubber products",9359819.0,7520344.0,1839475.0,80.34710927636527
+Alberta,Domestic export,Consumer goods,7098172.0,5075240.0,2022932.0,71.500662424072
+Alberta,Domestic export,Electronic and electrical equipment and parts,1618882.0,1055739.0,563143.0,65.21407984028484
+Alberta,Domestic export,Energy products,135444046.0,124525931.0,10918115.0,91.93902181569503
+Alberta,Domestic export,"Farm, fishing and intermediate food products",10687412.0,4165954.0,6521458.0,38.98000750789808
+Alberta,Domestic export,Forestry products and building and packaging materials,4333373.0,3300133.0,1033240.0,76.15621826230975
+Alberta,Domestic export,"Industrial machinery, equipment and parts",4074284.0,3232204.0,842080.0,79.33182861086757
+Alberta,Domestic export,Metal and non-metallic mineral products,1963779.0,1057360.0,906419.0,53.843125932195015
+Alberta,Domestic export,Metal ores and non-metallic minerals,1226629.0,423304.0,803325.0,34.509537928746184
+Alberta,Domestic export,Motor vehicles and parts,711866.0,618979.0,92887.0,86.95161729876128
+British Columbia,Domestic export,Aircraft and other transportation equipment and parts,612285.0,472841.0,139444.0,77.22563838735229
+British Columbia,Domestic export,"Basic and industrial chemical, plastic and rubber products",1303553.0,917461.0,386092.0,70.3815648462318
+British Columbia,Domestic export,Consumer goods,4289609.0,3106283.0,1183326.0,72.41412911992678
+British Columbia,Domestic export,Electronic and electrical equipment and parts,3572359.0,2468017.0,1104342.0,69.08647759085802
+British Columbia,Domestic export,Energy products,16505407.0,6133272.0,10372135.0,37.15916850762905
+British Columbia,Domestic export,"Farm, fishing and intermediate food products",2938058.0,2158128.0,779930.0,73.45423405528413
+British Columbia,Domestic export,Forestry products and building and packaging materials,10801269.0,6479655.0,4321614.0,59.989756759136355
+British Columbia,Domestic export,"Industrial machinery, equipment and parts",2583158.0,1997421.0,585737.0,77.32477068766215
+British Columbia,Domestic export,Metal and non-metallic mineral products,4105540.0,2962251.0,1143289.0,72.15253048320075
+British Columbia,Domestic export,Metal ores and non-metallic minerals,6507251.0,115847.0,6391404.0,1.780275572588179
+British Columbia,Domestic export,Motor vehicles and parts,853117.0,621702.0,231415.0,72.8741778677485
+Manitoba,Domestic export,Aircraft and other transportation equipment and parts,511900.0,491028.0,20872.0,95.92264114084782
+Manitoba,Domestic export,"Basic and industrial chemical, plastic and rubber products",941018.0,901295.0,39723.0,95.77872049206285
+Manitoba,Domestic export,Consumer goods,4483324.0,2741078.0,1742246.0,61.13941352442964
+Manitoba,Domestic export,Electronic and electrical equipment and parts,576246.0,398007.0,178239.0,69.0689393071709
+Manitoba,Domestic export,Energy products,1122238.0,1120643.0,1595.0,99.85787328534589
+Manitoba,Domestic export,"Farm, fishing and intermediate food products",6167094.0,2604729.0,3562365.0,42.235921813418116
+Manitoba,Domestic export,Forestry products and building and packaging materials,869530.0,825568.0,43962.0,94.94416523869216
+Manitoba,Domestic export,"Industrial machinery, equipment and parts",1842469.0,1538207.0,304262.0,83.4861807715625
+Manitoba,Domestic export,Metal and non-metallic mineral products,427925.0,323269.0,104656.0,75.54337792837529
+Manitoba,Domestic export,Metal ores and non-metallic minerals,167833.0,85350.0,82483.0,50.85412284830755
+Manitoba,Domestic export,Motor vehicles and parts,1428448.0,1411537.0,16911.0,98.81612771343444
+New Brunswick,Domestic export,Aircraft and other transportation equipment and parts,35801.0,30951.0,4850.0,86.45289237730789
+New Brunswick,Domestic export,"Basic and industrial chemical, plastic and rubber products",3923569.0,3854452.0,69117.0,98.23841507566198
+New Brunswick,Domestic export,Consumer goods,1532808.0,1293946.0,238862.0,84.4167045057176
+New Brunswick,Domestic export,Electronic and electrical equipment and parts,122552.0,76105.0,46447.0,62.10016972387231
+New Brunswick,Domestic export,Energy products,6098312.0,5621524.0,476788.0,92.18163977179259
+New Brunswick,Domestic export,"Farm, fishing and intermediate food products",1597322.0,1364300.0,233022.0,85.41170784600726
+New Brunswick,Domestic export,Forestry products and building and packaging materials,2154466.0,1751418.0,403048.0,81.29244091111208
+New Brunswick,Domestic export,"Industrial machinery, equipment and parts",206933.0,185594.0,21339.0,89.68796663654419
+New Brunswick,Domestic export,Metal and non-metallic mineral products,47299.0,38659.0,8640.0,81.73322903232626
+New Brunswick,Domestic export,Metal ores and non-metallic minerals,166099.0,140737.0,25362.0,84.73079308123468
+New Brunswick,Domestic export,Motor vehicles and parts,41910.0,31513.0,10397.0,75.1920782629444
+Newfoundland and Labrador,Domestic export,Aircraft and other transportation equipment and parts,5421.0,4597.0,824.0,84.79985242575171
+Newfoundland and Labrador,Domestic export,"Basic and industrial chemical, plastic and rubber products",570607.0,504422.0,66185.0,88.40094846365362
+Newfoundland and Labrador,Domestic export,Consumer goods,247391.0,76932.0,170459.0,31.097331754186694
+Newfoundland and Labrador,Domestic export,Electronic and electrical equipment and parts,33292.0,10406.0,22886.0,31.256758380391684
+Newfoundland and Labrador,Domestic export,Energy products,7203132.0,2370224.0,4832908.0,32.90546390098085
+Newfoundland and Labrador,Domestic export,"Farm, fishing and intermediate food products",1492243.0,1156071.0,336172.0,77.47203371032734
+Newfoundland and Labrador,Domestic export,Forestry products and building and packaging materials,139997.0,30046.0,109951.0,21.461888469038623
+Newfoundland and Labrador,Domestic export,"Industrial machinery, equipment and parts",17210.0,8515.0,8695.0,49.47704822777455
+Newfoundland and Labrador,Domestic export,Metal and non-metallic mineral products,1100860.0,364788.0,736072.0,33.13663862798176
+Newfoundland and Labrador,Domestic export,Metal ores and non-metallic minerals,2686955.0,60725.0,2626230.0,2.259993189316531
+Newfoundland and Labrador,Domestic export,Motor vehicles and parts,8591.0,278.0,8313.0,3.235944593178908
+Nova Scotia,Domestic export,Aircraft and other transportation equipment and parts,69058.0,37177.0,31881.0,53.83445799183295
+Nova Scotia,Domestic export,"Basic and industrial chemical, plastic and rubber products",328955.0,230305.0,98650.0,70.01109574257877
+Nova Scotia,Domestic export,Consumer goods,1077773.0,643834.0,433939.0,59.737440073187955
+Nova Scotia,Domestic export,Electronic and electrical equipment and parts,349627.0,215827.0,133800.0,61.73064437243119
+Nova Scotia,Domestic export,Energy products,50710.0,20742.0,29968.0,40.9031749161901
+Nova Scotia,Domestic export,"Farm, fishing and intermediate food products",1858058.0,993843.0,864215.0,53.48826570537626
+Nova Scotia,Domestic export,Forestry products and building and packaging materials,585194.0,520450.0,64744.0,88.93631855418887
+Nova Scotia,Domestic export,"Industrial machinery, equipment and parts",171738.0,98829.0,72909.0,57.546378786290745
+Nova Scotia,Domestic export,Metal and non-metallic mineral products,287859.0,96356.0,191503.0,33.47333243011335
+Nova Scotia,Domestic export,Metal ores and non-metallic minerals,130892.0,127514.0,3378.0,97.41924640161355
+Nova Scotia,Domestic export,Motor vehicles and parts,1637621.0,1530832.0,106789.0,93.47901620704668
+Ontario,Domestic export,Aircraft and other transportation equipment and parts,5492209.0,3114134.0,2378075.0,56.70093763729676
+Ontario,Domestic export,"Basic and industrial chemical, plastic and rubber products",14658436.0,12734697.0,1923739.0,86.87623290779453
+Ontario,Domestic export,Consumer goods,42310601.0,34268382.0,8042219.0,80.99242551529817
+Ontario,Domestic export,Electronic and electrical equipment and parts,13650948.0,10225391.0,3425557.0,74.90608710838251
+Ontario,Domestic export,Energy products,3143682.0,2633100.0,510582.0,83.75847175382243
+Ontario,Domestic export,"Farm, fishing and intermediate food products",10011682.0,6500615.0,3511067.0,64.93029842537948
+Ontario,Domestic export,Forestry products and building and packaging materials,12195770.0,11646838.0,548932.0,95.49899678331093
+Ontario,Domestic export,"Industrial machinery, equipment and parts",21217831.0,17182429.0,4035402.0,80.98108143099076
+Ontario,Domestic export,Metal and non-metallic mineral products,72539209.0,24855228.0,47683981.0,34.26454236632219
+Ontario,Domestic export,Metal ores and non-metallic minerals,984771.0,429615.0,555156.0,43.625878503733354
+Ontario,Domestic export,Motor vehicles and parts,64870774.0,61873258.0,2997516.0,95.3792504464337
+Prince Edward Island,Domestic export,Aircraft and other transportation equipment and parts,294563.0,240520.0,54043.0,81.65316078394096
+Prince Edward Island,Domestic export,"Basic and industrial chemical, plastic and rubber products",78416.0,26049.0,52367.0,33.21898592124057
+Prince Edward Island,Domestic export,Consumer goods,1152179.0,1005379.0,146800.0,87.25892417758004
+Prince Edward Island,Domestic export,Electronic and electrical equipment and parts,42329.0,6127.0,36202.0,14.474710009686031
+Prince Edward Island,Domestic export,Energy products,45.0,45.0,0.0,100.0
+Prince Edward Island,Domestic export,"Farm, fishing and intermediate food products",588700.0,453264.0,135436.0,76.99405469678953
+Prince Edward Island,Domestic export,Forestry products and building and packaging materials,50480.0,48768.0,1712.0,96.60855784469096
+Prince Edward Island,Domestic export,"Industrial machinery, equipment and parts",42249.0,34484.0,7765.0,81.6208667660773
+Prince Edward Island,Domestic export,Metal and non-metallic mineral products,5293.0,3655.0,1638.0,69.0534668430002
+Prince Edward Island,Domestic export,Metal ores and non-metallic minerals,2275.0,2044.0,231.0,89.84615384615384
+Prince Edward Island,Domestic export,Motor vehicles and parts,13012.0,11741.0,1271.0,90.23209345219797
+Quebec,Domestic export,Aircraft and other transportation equipment and parts,20768852.0,13227265.0,7541587.0,63.68799296176794
+Quebec,Domestic export,"Basic and industrial chemical, plastic and rubber products",5458600.0,4368353.0,1090247.0,80.02698494119372
+Quebec,Domestic export,Consumer goods,17938098.0,14355984.0,3582114.0,80.03069221720162
+Quebec,Domestic export,Electronic and electrical equipment and parts,6772255.0,4451951.0,2320304.0,65.73808871638768
+Quebec,Domestic export,Energy products,4755187.0,3972730.0,782457.0,83.5451897054732
+Quebec,Domestic export,"Farm, fishing and intermediate food products",4079831.0,2315797.0,1764034.0,56.76208156661391
+Quebec,Domestic export,Forestry products and building and packaging materials,11881374.0,10524527.0,1356847.0,88.58004974845502
+Quebec,Domestic export,"Industrial machinery, equipment and parts",8307615.0,5818420.0,2489195.0,70.03718877198811
+Quebec,Domestic export,Metal and non-metallic mineral products,22156950.0,18287770.0,3869180.0,82.53739797219383
+Quebec,Domestic export,Metal ores and non-metallic minerals,7264171.0,823638.0,6440533.0,11.338361941094172
+Quebec,Domestic export,Motor vehicles and parts,6472978.0,4925516.0,1547462.0,76.09350750149314
+Saskatchewan,Domestic export,Aircraft and other transportation equipment and parts,9355.0,6250.0,3105.0,66.80919294494923
+Saskatchewan,Domestic export,"Basic and industrial chemical, plastic and rubber products",323863.0,300011.0,23852.0,92.635157458555
+Saskatchewan,Domestic export,Consumer goods,188060.0,162971.0,25089.0,86.65904498564288
+Saskatchewan,Domestic export,Electronic and electrical equipment and parts,169647.0,146284.0,23363.0,86.22846263122837
+Saskatchewan,Domestic export,Energy products,14254732.0,12728550.0,1526182.0,89.29350618447263
+Saskatchewan,Domestic export,"Farm, fishing and intermediate food products",17902420.0,4861136.0,13041284.0,27.15351332389699
+Saskatchewan,Domestic export,Forestry products and building and packaging materials,540852.0,315917.0,224935.0,58.410988588375375
+Saskatchewan,Domestic export,"Industrial machinery, equipment and parts",615270.0,484087.0,131183.0,78.67879142490288
+Saskatchewan,Domestic export,Metal and non-metallic mineral products,306265.0,243209.0,63056.0,79.41129414069515
+Saskatchewan,Domestic export,Metal ores and non-metallic minerals,8996430.0,4160986.0,4835444.0,46.25152421571668
+Saskatchewan,Domestic export,Motor vehicles and parts,189204.0,184341.0,4863.0,97.42975835606012

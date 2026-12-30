@@ -1,0 +1,376 @@
+{
+ "table": "14-10-0327-01",
+ "product_id": 14100327,
+ "title": "Labour force characteristics by gender and detailed age group, annual",
+ "release_time": "2026-01-09T08:30",
+ "retrieved": "2026-12-12",
+ "method": "Statistics Canada Web Data Service, getDataFromCubePidCoordAndLatestNPeriods",
+ "requests": [
+  {
+   "latest_n": 3,
+   "coordinates": [
+    "2.3.1.1.0.0.0.0.0.0",
+    "3.3.1.1.0.0.0.0.0.0",
+    "4.3.1.1.0.0.0.0.0.0",
+    "5.3.1.1.0.0.0.0.0.0",
+    "6.3.1.1.0.0.0.0.0.0",
+    "7.3.1.1.0.0.0.0.0.0",
+    "8.3.1.1.0.0.0.0.0.0",
+    "9.3.1.1.0.0.0.0.0.0",
+    "10.3.1.1.0.0.0.0.0.0",
+    "11.3.1.1.0.0.0.0.0.0"
+   ]
+  }
+ ],
+ "doi": "https://doi.org/10.25318/1410032701-eng",
+ "units": {
+  "value": "Persons in thousands"
+ },
+ "dimensions": [
+  {
+   "position": 1,
+   "name": "Geography",
+   "members": {
+    "2": "Newfoundland and Labrador",
+    "3": "Prince Edward Island",
+    "4": "Nova Scotia",
+    "5": "New Brunswick",
+    "6": "Quebec",
+    "7": "Ontario",
+    "8": "Manitoba",
+    "9": "Saskatchewan",
+    "10": "Alberta",
+    "11": "British Columbia"
+   }
+  },
+  {
+   "position": 2,
+   "name": "Labour force characteristics",
+   "members": {
+    "3": "Employment"
+   }
+  },
+  {
+   "position": 3,
+   "name": "Gender",
+   "members": {
+    "1": "Total - Gender"
+   }
+  },
+  {
+   "position": 4,
+   "name": "Age group",
+   "members": {
+    "1": "15 years and over"
+   }
+  }
+ ],
+ "series": [
+  {
+   "coordinate": "10.3.1.1.0.0.0.0.0.0",
+   "vector_id": 1063548602,
+   "points": [
+    {
+     "ref_period": "2023-01-01",
+     "value": 2442.6,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    },
+    {
+     "ref_period": "2024-01-01",
+     "value": 2518.9,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    },
+    {
+     "ref_period": "2025-01-01",
+     "value": 2590.1,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    }
+   ]
+  },
+  {
+   "coordinate": "11.3.1.1.0.0.0.0.0.0",
+   "vector_id": 1063549394,
+   "points": [
+    {
+     "ref_period": "2023-01-01",
+     "value": 2847.9,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    },
+    {
+     "ref_period": "2024-01-01",
+     "value": 2914,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    },
+    {
+     "ref_period": "2025-01-01",
+     "value": 2946.2,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    }
+   ]
+  },
+  {
+   "coordinate": "2.3.1.1.0.0.0.0.0.0",
+   "vector_id": 1063542266,
+   "points": [
+    {
+     "ref_period": "2023-01-01",
+     "value": 238.3,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    },
+    {
+     "ref_period": "2024-01-01",
+     "value": 245,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    },
+    {
+     "ref_period": "2025-01-01",
+     "value": 244.8,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    }
+   ]
+  },
+  {
+   "coordinate": "3.3.1.1.0.0.0.0.0.0",
+   "vector_id": 1063543058,
+   "points": [
+    {
+     "ref_period": "2023-01-01",
+     "value": 89.3,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    },
+    {
+     "ref_period": "2024-01-01",
+     "value": 92.5,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    },
+    {
+     "ref_period": "2025-01-01",
+     "value": 93.5,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    }
+   ]
+  },
+  {
+   "coordinate": "4.3.1.1.0.0.0.0.0.0",
+   "vector_id": 1063543850,
+   "points": [
+    {
+     "ref_period": "2023-01-01",
+     "value": 505.3,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    },
+    {
+     "ref_period": "2024-01-01",
+     "value": 521.3,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    },
+    {
+     "ref_period": "2025-01-01",
+     "value": 523.5,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    }
+   ]
+  },
+  {
+   "coordinate": "5.3.1.1.0.0.0.0.0.0",
+   "vector_id": 1063544642,
+   "points": [
+    {
+     "ref_period": "2023-01-01",
+     "value": 388.6,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    },
+    {
+     "ref_period": "2024-01-01",
+     "value": 400,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    },
+    {
+     "ref_period": "2025-01-01",
+     "value": 405.2,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    }
+   ]
+  },
+  {
+   "coordinate": "6.3.1.1.0.0.0.0.0.0",
+   "vector_id": 1063545434,
+   "points": [
+    {
+     "ref_period": "2023-01-01",
+     "value": 4522.8,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    },
+    {
+     "ref_period": "2024-01-01",
+     "value": 4566,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    },
+    {
+     "ref_period": "2025-01-01",
+     "value": 4644.8,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    }
+   ]
+  },
+  {
+   "coordinate": "7.3.1.1.0.0.0.0.0.0",
+   "vector_id": 1063546226,
+   "points": [
+    {
+     "ref_period": "2023-01-01",
+     "value": 8006.1,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    },
+    {
+     "ref_period": "2024-01-01",
+     "value": 8146.1,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    },
+    {
+     "ref_period": "2025-01-01",
+     "value": 8227,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    }
+   ]
+  },
+  {
+   "coordinate": "8.3.1.1.0.0.0.0.0.0",
+   "vector_id": 1063547018,
+   "points": [
+    {
+     "ref_period": "2023-01-01",
+     "value": 706.8,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    },
+    {
+     "ref_period": "2024-01-01",
+     "value": 724.4,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    },
+    {
+     "ref_period": "2025-01-01",
+     "value": 736.2,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    }
+   ]
+  },
+  {
+   "coordinate": "9.3.1.1.0.0.0.0.0.0",
+   "vector_id": 1063547810,
+   "points": [
+    {
+     "ref_period": "2023-01-01",
+     "value": 587,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    },
+    {
+     "ref_period": "2024-01-01",
+     "value": 602.2,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    },
+    {
+     "ref_period": "2025-01-01",
+     "value": 617.4,
+     "symbol_code": 0,
+     "status_code": 0,
+     "scalar_factor_code": 0,
+     "decimals": 1
+    }
+   ]
+  }
+ ],
+ "requested_without_data": [],
+ "notes": [
+  "To ensure respondent confidentiality, estimates below a certain threshold are suppressed. For Canada, Quebec, Ontario, Alberta and British Columbia suppression is applied to all data below 1,500. The threshold level for Newfoundland and Labrador, Nova Scotia, New Brunswick, Manitoba and Saskatchewan is 500, while in Prince Edward Island, estimates under 200 are suppressed. For census metropolitan areas (CMAs) and economic regions (ERs), use their respective provincial suppression levels mentioned above. Estimates are based on smaller sample sizes the more detailed the table becomes, which could result in lower data quality.",
+  "On April 5, 2019, this table replaced archived table 14-10-0018.",
+  "Starting in 2006, enhancements to the Labour Force Survey data processing system may have introduced a level shift in some estimates, particularly for less common labour force characteristics. Use caution when comparing estimates before and after 2006. For more information, contact statcan.labour-travail.statcan@statcan.gc.ca"
+ ]
+}

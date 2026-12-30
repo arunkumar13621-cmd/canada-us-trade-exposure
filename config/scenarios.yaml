@@ -1,0 +1,7 @@
+# Scenarios for the input-output estimate. A drop is the percent fall in 2025 US-bound domestic
+# exports. default_drop_pct applies to every product section; drop_pct_by_product overrides it.
+# Product names must match the North American Product Classification System sections in table 12-10-0175-01.
+scenarios:
+  - id: uniform_10
+    name: 10% drop in US-bound exports of every product
+    default_drop_pct: 10
